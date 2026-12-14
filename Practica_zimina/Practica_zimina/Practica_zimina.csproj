@@ -213,5 +213,17 @@
     <EmbeddedResource Include="SettingsForm.resx">
       <DependentUpon>SettingsForm.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Resources\captcha1.png">
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\captcha2.png">
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\captcha3.png">
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\captcha4.png">
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\captcha5.png">
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\captcha6.png">
+    </EmbeddedResource>
   </ItemGroup>
 </Project>
