@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
@@ -124,6 +124,28 @@
     <Compile Include="Helpers.cs" />
     <Compile Include="Session.cs" />
     <Compile Include="Program.cs" />
+    <Compile Include="AppSettings.cs" />
+    <Compile Include="PasswordHasher.cs" />
+    <Compile Include="DbInitializer.cs" />
+    <Compile Include="IdleManager.cs" />
+    <Compile Include="SettingsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SettingsForm.Designer.cs">
+      <DependentUpon>SettingsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalog.Designer.cs">
+      <DependentUpon>Catalog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WriteOff.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WriteOff.Designer.cs">
+      <DependentUpon>WriteOff.cs</DependentUpon>
+    </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="Authorization.resx">
       <DependentUpon>Authorization.cs</DependentUpon>
@@ -158,19 +180,44 @@
     <EmbeddedResource Include="Merchandiser.resx">
       <DependentUpon>Merchandiser.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="SettingsForm.resx">
+      <DependentUpon>SettingsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalog.resx">
+      <DependentUpon>Catalog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WriteOff.resx">
+      <DependentUpon>WriteOff.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Products.resx">
       <DependentUpon>Products.cs</DependentUpon>
     </EmbeddedResource>
-    <None Include="Properties\Settings.settings">
-      <Generator>SettingsSingleFileGenerator</Generator>
-      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
-    </None>
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\iphone.jpg" />
+    <EmbeddedResource Include="Resources\placeholder.png">
+      <LogicalName>Practica_zimina.Resources.placeholder.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\captcha1.png">
+      <LogicalName>Practica_zimina.Resources.captcha1.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\captcha2.png">
+      <LogicalName>Practica_zimina.Resources.captcha2.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\captcha3.png">
+      <LogicalName>Practica_zimina.Resources.captcha3.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\captcha4.png">
+      <LogicalName>Practica_zimina.Resources.captcha4.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\captcha5.png">
+      <LogicalName>Practica_zimina.Resources.captcha5.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\captcha6.png">
+      <LogicalName>Practica_zimina.Resources.captcha6.png</LogicalName>
+    </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
     <COMReference Include="Microsoft.Office.Core">
@@ -202,38 +249,4 @@
     </COMReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <ItemGroup>
-    <Compile Include="AppSettings.cs" />
-    <Compile Include="DbInitializer.cs" />
-    <Compile Include="SettingsForm.cs" />
-    <Compile Include="SettingsForm.Designer.cs">
-      <DependentUpon>SettingsForm.cs</DependentUpon>
-    </Compile>
-    <Compile Include="PasswordHasher.cs" />
-    <Compile Include="IdleManager.cs" />
-    <Compile Include="Catalog.cs" />
-    <Compile Include="Catalog.Designer.cs">
-      <DependentUpon>Catalog.cs</DependentUpon>
-    </Compile>
-    <EmbeddedResource Include="SettingsForm.resx">
-      <DependentUpon>SettingsForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Catalog.resx">
-      <DependentUpon>Catalog.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Resources\captcha1.png">
-    </EmbeddedResource>
-    <EmbeddedResource Include="Resources\captcha2.png">
-    </EmbeddedResource>
-    <EmbeddedResource Include="Resources\captcha3.png">
-    </EmbeddedResource>
-    <EmbeddedResource Include="Resources\captcha4.png">
-    </EmbeddedResource>
-    <EmbeddedResource Include="Resources\captcha5.png">
-    </EmbeddedResource>
-    <EmbeddedResource Include="Resources\captcha6.png">
-    </EmbeddedResource>
-    <EmbeddedResource Include="Resources\placeholder.png">
-    </EmbeddedResource>
-  </ItemGroup>
 </Project>
