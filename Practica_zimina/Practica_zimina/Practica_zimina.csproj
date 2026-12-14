@@ -211,8 +211,15 @@
     </Compile>
     <Compile Include="PasswordHasher.cs" />
     <Compile Include="IdleManager.cs" />
+    <Compile Include="Catalog.cs" />
+    <Compile Include="Catalog.Designer.cs">
+      <DependentUpon>Catalog.cs</DependentUpon>
+    </Compile>
     <EmbeddedResource Include="SettingsForm.resx">
       <DependentUpon>SettingsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalog.resx">
+      <DependentUpon>Catalog.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Resources\captcha1.png">
     </EmbeddedResource>
@@ -225,6 +232,8 @@
     <EmbeddedResource Include="Resources\captcha5.png">
     </EmbeddedResource>
     <EmbeddedResource Include="Resources\captcha6.png">
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\placeholder.png">
     </EmbeddedResource>
   </ItemGroup>
 </Project>
